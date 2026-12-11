@@ -2,6 +2,8 @@
 
 A small Home Assistant Lovelace card for searching across multiple `todo` list entities.
 
+![Multi List Search Card screenshot](docs/screenshot.svg)
+
 It shows a search box at the top and one section per configured list below it. When the search is empty, all items in every list are shown. Typing filters the items across all lists by a case-insensitive "contains" match.
 
 This card is **read-only**. It loads items with Home Assistant's `todo/item/list` websocket API and never adds, updates, completes, or deletes list items.

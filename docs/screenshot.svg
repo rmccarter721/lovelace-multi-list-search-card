@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+  <rect width="1200" height="720" fill="#111827"/>
+  <rect x="48" y="48" width="1104" height="624" rx="24" fill="#1f2937"/>
+  <rect x="48" y="48" width="1104" height="112" rx="24" fill="#1f2937"/>
+  <rect x="80" y="84" width="1040" height="42" rx="10" fill="#0f172a" stroke="#4b5563"/>
+  <text x="104" y="111" fill="#9ca3af" font-family="Arial, sans-serif" font-size="20">Search items...</text>
+  <text x="80" y="210" fill="#f9fafb" font-family="Arial, sans-serif" font-size="30" font-weight="700">List search</text>
+  <rect x="80" y="250" width="500" height="300" rx="18" fill="#111827"/>
+  <rect x="620" y="250" width="500" height="300" rx="18" fill="#111827"/>
+  <text x="104" y="296" fill="#f3f4f6" font-family="Arial, sans-serif" font-size="24" font-weight="700">Garage Freezer</text>
+  <text x="644" y="296" fill="#f3f4f6" font-family="Arial, sans-serif" font-size="24" font-weight="700">Indoor Freezer</text>
+  <text x="104" y="342" fill="#d1d5db" font-family="Arial, sans-serif" font-size="22">Chicken with peas</text>
+  <text x="644" y="342" fill="#d1d5db" font-family="Arial, sans-serif" font-size="22">Peas with chicken and pork</text>
+  <text x="104" y="388" fill="#d1d5db" font-family="Arial, sans-serif" font-size="22">Chicken pie</text>
+  <text x="644" y="388" fill="#d1d5db" font-family="Arial, sans-serif" font-size="22">Chicken curry</text>
+  <text x="104" y="434" fill="#d1d5db" font-family="Arial, sans-serif" font-size="22">Spinach</text>
+  <text x="644" y="434" fill="#d1d5db" font-family="Arial, sans-serif" font-size="22">Beef stew</text>
+</svg>
