@@ -132,7 +132,6 @@ class MultiListSearchCard extends HTMLElement {
           .mls-empty { color: var(--secondary-text-color); font-size: 0.9rem; padding: 10px 0 2px 0; font-style: italic; }
           .mls-status { color: var(--secondary-text-color); font-size: 0.9rem; padding: 8px 0; }
           .mls-error { color: var(--error-color, #c62828); font-size: 0.9rem; padding: 8px 0; }
-          .mls-meta { font-size: 0.8rem; color: var(--secondary-text-color); margin-top: 12px; }
         </style>
         <div class="mls">
           <div class="mls-header">
@@ -147,7 +146,6 @@ class MultiListSearchCard extends HTMLElement {
           <div id="mls-body">
             ${this._renderBody()}
           </div>
-          <div class="mls-meta">Read-only. Items are loaded from Home Assistant todo lists and are never modified by this card.</div>
         </div>
       </ha-card>
     `;
